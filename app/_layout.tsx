@@ -1,5 +1,4 @@
 import { useFonts } from 'expo-font';
-import * as NavigationBar from 'expo-navigation-bar';
 import { Slot } from 'expo-router';
 import React from 'react';
 import { Platform, View } from 'react-native';
@@ -9,8 +8,7 @@ import { globalStyles } from '@/styles/global-styles';
 const isAndroid = Platform.OS === 'android';
 
 if (isAndroid) {
-  NavigationBar.setPositionAsync('relative');
-  NavigationBar.setBackgroundColorAsync('black');
+  // NavigationBar.setBackgroundColorAsync('black'); // Warning
 }
 
 const RootLayout = () => {
